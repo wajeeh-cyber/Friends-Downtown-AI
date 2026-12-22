@@ -1,0 +1,137 @@
+{
+  "demo": true,
+  "floors": [
+    {
+      "level": 0,
+      "tables": [
+        {
+          "label": "G1",
+          "row": 1,
+          "col": 1,
+          "room": "Window",
+          "capacity": 2,
+          "status": "open",
+          "canBook": false
+        },
+        {
+          "label": "G2",
+          "row": 1,
+          "col": 2,
+          "room": "Family area",
+          "capacity": 4,
+          "status": "reserved",
+          "canBook": false
+        },
+        {
+          "label": "G3",
+          "row": 1,
+          "col": 3,
+          "room": "Courtyard side",
+          "capacity": 6,
+          "status": "unpublished",
+          "canBook": false
+        },
+        {
+          "label": "G4",
+          "row": 2,
+          "col": 1,
+          "room": "Window",
+          "capacity": 4,
+          "status": "open",
+          "canBook": false
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "tables": [
+        {
+          "label": "F1",
+          "row": 1,
+          "col": 1,
+          "room": "Window",
+          "capacity": 2,
+          "status": "open",
+          "canBook": false
+        },
+        {
+          "label": "F2",
+          "row": 1,
+          "col": 2,
+          "room": "Family area",
+          "capacity": 4,
+          "status": "reserved",
+          "canBook": false
+        },
+        {
+          "label": "F3",
+          "row": 1,
+          "col": 3,
+          "room": "Courtyard side",
+          "capacity": 6,
+          "status": "unpublished",
+          "canBook": false
+        },
+        {
+          "label": "F4",
+          "row": 2,
+          "col": 1,
+          "room": "Window",
+          "capacity": 4,
+          "status": "open",
+          "canBook": false
+        },
+        {
+          "label": "F5",
+          "row": 2,
+          "col": 2,
+          "room": "Family area",
+          "capacity": 2,
+          "status": "open",
+          "canBook": false
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "tables": [
+        {
+          "label": "S1",
+          "row": 1,
+          "col": 1,
+          "room": "Window",
+          "capacity": 2,
+          "status": "open",
+          "canBook": false
+        },
+        {
+          "label": "S2",
+          "row": 1,
+          "col": 2,
+          "room": "Family area",
+          "capacity": 4,
+          "status": "reserved",
+          "canBook": false
+        },
+        {
+          "label": "S3",
+          "row": 1,
+          "col": 3,
+          "room": "Courtyard side",
+          "capacity": 6,
+          "status": "unpublished",
+          "canBook": false
+        },
+        {
+          "label": "S4",
+          "row": 2,
+          "col": 1,
+          "room": "Window",
+          "capacity": 4,
+          "status": "open",
+          "canBook": false
+        }
+      ]
+    }
+  ]
+}

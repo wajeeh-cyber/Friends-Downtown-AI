@@ -1,0 +1,333 @@
+{
+  "notice": "Possible ingredients only. Recipes vary. For allergies, check with the restaurant.",
+  "dishes": {
+    "pizza": {
+      "name": "Pizza",
+      "model_index": 13,
+      "common": [
+        "wheat dough",
+        "tomato sauce",
+        "mozzarella"
+      ],
+      "possible_variations": [
+        "chicken",
+        "peppers",
+        "olives",
+        "onion"
+      ],
+      "restaurant_verified": false
+    },
+    "burger": {
+      "name": "Burger",
+      "model_index": 1,
+      "common": [
+        "bun",
+        "patty",
+        "sauce"
+      ],
+      "possible_variations": [
+        "chicken",
+        "beef",
+        "cheese",
+        "lettuce",
+        "pickles"
+      ],
+      "restaurant_verified": false
+    },
+    "pasta": {
+      "name": "Pasta",
+      "model_index": 12,
+      "common": [
+        "pasta",
+        "sauce"
+      ],
+      "possible_variations": [
+        "cream",
+        "garlic",
+        "tomato",
+        "chicken",
+        "cheese"
+      ],
+      "restaurant_verified": false
+    },
+    "lasagna": {
+      "name": "Lasagna",
+      "model_index": 10,
+      "common": [
+        "pasta sheets",
+        "sauce",
+        "cheese"
+      ],
+      "possible_variations": [
+        "ground meat",
+        "white sauce",
+        "tomatoes",
+        "spinach"
+      ],
+      "restaurant_verified": false
+    },
+    "chow_mein": {
+      "name": "Chow Mein",
+      "model_index": 4,
+      "common": [
+        "noodles",
+        "vegetables",
+        "oil"
+      ],
+      "possible_variations": [
+        "soy sauce",
+        "chicken",
+        "cabbage",
+        "carrots"
+      ],
+      "restaurant_verified": false
+    },
+    "chicken_wings": {
+      "name": "Chicken Wings",
+      "model_index": 3,
+      "common": [
+        "chicken wings",
+        "seasoning"
+      ],
+      "possible_variations": [
+        "flour",
+        "hot sauce",
+        "butter",
+        "garlic"
+      ],
+      "restaurant_verified": false
+    },
+    "fried_chicken": {
+      "name": "Fried Chicken",
+      "model_index": 7,
+      "common": [
+        "chicken",
+        "oil",
+        "seasoning"
+      ],
+      "possible_variations": [
+        "flour",
+        "egg",
+        "buttermilk",
+        "breadcrumbs"
+      ],
+      "restaurant_verified": false
+    },
+    "shawarma": {
+      "name": "Shawarma",
+      "model_index": 17,
+      "common": [
+        "seasoned meat",
+        "spices"
+      ],
+      "possible_variations": [
+        "flatbread",
+        "chicken",
+        "beef",
+        "tahini",
+        "garlic sauce",
+        "pickles"
+      ],
+      "restaurant_verified": false
+    },
+    "chicken_roll": {
+      "name": "Chicken Roll",
+      "model_index": null,
+      "common": [
+        "flatbread",
+        "chicken"
+      ],
+      "possible_variations": [
+        "onion",
+        "chutney",
+        "mayonnaise",
+        "cabbage"
+      ],
+      "restaurant_verified": false
+    },
+    "french_fries": {
+      "name": "French Fries",
+      "model_index": 6,
+      "common": [
+        "potatoes",
+        "oil"
+      ],
+      "possible_variations": [
+        "salt",
+        "spices",
+        "cheese",
+        "sauce"
+      ],
+      "restaurant_verified": false
+    },
+    "biryani": {
+      "name": "Biryani",
+      "model_index": 0,
+      "common": [
+        "rice",
+        "onions",
+        "spices"
+      ],
+      "possible_variations": [
+        "chicken",
+        "beef",
+        "mutton",
+        "yogurt",
+        "potatoes",
+        "mint",
+        "ghee"
+      ],
+      "restaurant_verified": false
+    },
+    "karahi": {
+      "name": "Karahi",
+      "model_index": 9,
+      "common": [
+        "tomatoes",
+        "ginger",
+        "garlic",
+        "chillies"
+      ],
+      "possible_variations": [
+        "chicken",
+        "mutton",
+        "beef",
+        "yogurt",
+        "oil"
+      ],
+      "restaurant_verified": false
+    },
+    "chicken_handi": {
+      "name": "Chicken Handi",
+      "model_index": null,
+      "common": [
+        "chicken",
+        "ginger",
+        "garlic",
+        "spices"
+      ],
+      "possible_variations": [
+        "cream",
+        "yogurt",
+        "tomatoes",
+        "cashews",
+        "butter"
+      ],
+      "restaurant_verified": false
+    },
+    "seekh_kabab": {
+      "name": "Seekh Kabab",
+      "model_index": 16,
+      "common": [
+        "minced meat",
+        "spices"
+      ],
+      "possible_variations": [
+        "beef",
+        "chicken",
+        "mutton",
+        "onion",
+        "coriander",
+        "chillies"
+      ],
+      "restaurant_verified": false
+    },
+    "chicken_tikka": {
+      "name": "Chicken Tikka",
+      "model_index": 2,
+      "common": [
+        "chicken",
+        "spices"
+      ],
+      "possible_variations": [
+        "yogurt",
+        "lemon",
+        "ginger",
+        "garlic",
+        "oil"
+      ],
+      "restaurant_verified": false
+    },
+    "malai_boti": {
+      "name": "Malai Boti",
+      "model_index": 11,
+      "common": [
+        "boneless chicken",
+        "cream",
+        "spices"
+      ],
+      "possible_variations": [
+        "yogurt",
+        "cheese",
+        "garlic",
+        "lemon"
+      ],
+      "restaurant_verified": false
+    },
+    "daal": {
+      "name": "Daal",
+      "model_index": 5,
+      "common": [
+        "lentils",
+        "spices"
+      ],
+      "possible_variations": [
+        "garlic",
+        "cumin",
+        "tomato",
+        "ghee",
+        "butter",
+        "cream"
+      ],
+      "restaurant_verified": false
+    },
+    "fried_rice": {
+      "name": "Fried Rice",
+      "model_index": 8,
+      "common": [
+        "rice",
+        "oil"
+      ],
+      "possible_variations": [
+        "egg",
+        "soy sauce",
+        "chicken",
+        "carrots",
+        "peas"
+      ],
+      "restaurant_verified": false
+    },
+    "salad": {
+      "name": "Salad",
+      "model_index": 15,
+      "common": [
+        "vegetables"
+      ],
+      "possible_variations": [
+        "lettuce",
+        "cucumber",
+        "tomato",
+        "onion",
+        "cheese",
+        "dressing"
+      ],
+      "restaurant_verified": false
+    },
+    "raita": {
+      "name": "Raita",
+      "model_index": 14,
+      "common": [
+        "yogurt",
+        "seasoning"
+      ],
+      "possible_variations": [
+        "cucumber",
+        "mint",
+        "cumin",
+        "onion",
+        "coriander"
+      ],
+      "restaurant_verified": false
+    }
+  }
+}

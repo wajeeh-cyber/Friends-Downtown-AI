@@ -1,0 +1,34 @@
+{
+  "classes": [
+    "biryani",
+    "burger",
+    "chicken_tikka",
+    "chicken_wings",
+    "chow_mein",
+    "daal",
+    "french_fries",
+    "fried_chicken",
+    "fried_rice",
+    "karahi",
+    "lasagna",
+    "malai_boti",
+    "pasta",
+    "pizza",
+    "raita",
+    "salad",
+    "seekh_kabab",
+    "shawarma"
+  ],
+  "size": 160,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "output": "raw logits, not calibrated probabilities"
+}

@@ -1,0 +1,16 @@
+.env*
+*.keystore
+*.jks
+key.properties
+local.properties
+google-services.json
+*.sqlite*
+*.db
+*.apk
+*.aab
+node_modules/
+.dart_tool/
+.gradle/
+build/
+__pycache__/
+*.pyc
